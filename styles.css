@@ -35,11 +35,13 @@ header {
   font-weight: bold;
 }
 .nav:hover,
-.button:hover {
+.button:hover,
+.submit:hover {
   color: #a5a4a4;
 }
 .nav:active,
-.button:active {
+.button:active,
+.submit:active {
   color: #fff;
 }
 
@@ -134,4 +136,5 @@ textarea {
   color: #fff;
   border: none;
   border-radius: 2px;
+  cursor: pointer;
 }
