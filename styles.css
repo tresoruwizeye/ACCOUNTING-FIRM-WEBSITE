@@ -28,18 +28,28 @@ header {
 }
 
 .nav {
-  border-right: 2px solid #fff;
-  padding: 5px 30px;
+  border-right: 1px solid #fff;
   font-size: 20px;
   color: #fff;
   font-weight: bold;
+  width: 100%;
+  text-align: center;
+  margin: 20px auto;
 }
-.nav:hover,
+
+.nav a {
+  color: #fff;
+}
+
+.nav:last-child {
+  border-right: none;
+}
+.nav a:hover,
 .button:hover,
 .submit:hover {
   color: #a5a4a4;
 }
-.nav:active,
+.nav a:active,
 .button:active,
 .submit:active {
   color: #fff;
